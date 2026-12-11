@@ -13,6 +13,7 @@ const GAMES = [
         palette: ["#1e1424", "#5c1b36"],
         icon: "🛗",
         thumb: "",
+        status: "in-development",
         description: "Thực hiện thử thách bấm thang máy 4 bước từ bức thư của fan, Redhood, Mều và Chị Panda bị kéo vào chiều không gian quỷ ám và phải xuống địa ngục giải cứu linh hồn Chị Panda.",
         story: "Khởi đầu từ làng Pirate, nhóm Redhood mở chiếc rương trước nhà Mều và làm theo thử thách thang máy (Tầng 4 → Tầng 2 → Tầng 3 → kẹt ở Tầng 1). Bảng nút biến thành tầng -1 đến -16 dẫn xuống tầng AMPM đầy ma quái. Sau trận đánh với Ác Ma Thang Máy, Chị Panda bị mất một bên mắt và kẹt linh hồn, buộc Redhood và Mều phải nhờ Bà Phù Thủy mở thang cuốn xuống địa ngục đánh bại Quái Vật Panda cùng hai bản sao tà ác Redhood giả và Mều giả để đưa chị về.",
         characters: "Redhood, Mều, Chị Panda, HiroVN, FoxB, Bà Phù Thủy · Phản diện: Ma áo dài trắng, Ác Ma Thang Máy, Quái Vật Panda, Redhood giả & Mều giả.",
@@ -26,6 +27,7 @@ const GAMES = [
         palette: ["#1d1616", "#662018"],
         icon: "🪆",
         thumb: "",
+        status: "in-development",
         description: "Con búp bê gỗ từ miếu hoang hút oán khí của hai kẻ trộm cổ vật rồi hồi sinh thành Scary Child. Người chơi đột nhập biệt thự thu thập dụng cụ để tiêu diệt hoặc cảm hóa lời nguyền.",
         story: "Sau khi hai thanh niên Tùng và Khoa trộm búp bê gỗ cổ rồi gặp tai nạn trên đường đèo mưa bão, linh hồn cả hai bị hút vào con búp bê, đánh thức thực thể Scary Child mắt đỏ rực. Bà mẹ cùng Chàng trai #1 phải đột nhập căn biệt thự, né tránh Scary Child cùng con chó canh nhà, hoàn thành chuỗi tìm thang, xà beng, mật mã cửa, chìa khóa tủ, kiếm, hộp quẹt và sách thần chú với 3 kết cục: tiêu diệt bằng kiếm, bằng lửa hoặc cảm hóa.",
         characters: "Bà mẹ, Chàng trai #1 · Phản diện: Scary Child, Con chó canh nhà.",
@@ -149,7 +151,7 @@ const GAMES = [
         category: "Truyện ma",
         palette: ["#111c29", "#18465e"],
         icon: "🦈",
-        thumb: "",
+        thumb: "images/thumb_14_paranormal-shark.jpg",
         description: "Cuộc chạm trán kịch tính dưới lòng đại dương bí ẩn với chú cá mập siêu nhiên.",
         controls: "[Mũi tên] bơi né tránh · [Space] phản đòn.",
         url: ""
@@ -182,7 +184,7 @@ const GAMES = [
         category: "Doraemon & Shin",
         palette: ["#17301d", "#3d6120"],
         icon: "🦖",
-        thumb: "",
+        thumb: "images/thumb_11_nhat-ky-khung-long.jpg",
         description: "Cùng Shin kết bạn với chú khủng long nhỏ và vượt qua các thử thách hài hước.",
         controls: "[Mũi tên] di chuyển · [Space] tương tác.",
         url: ""
@@ -193,7 +195,7 @@ const GAMES = [
         category: "Doraemon & Shin",
         palette: ["#451d13", "#8a3c1c"],
         icon: "⚡",
-        thumb: "",
+        thumb: "images/thumb_10_dai-chien-sieu-nang-luc.jpg",
         description: "Trận chiến siêu năng lực của Shin và các bạn chống lại kẻ xấu bằng sức mạnh đặc biệt.",
         controls: "[Mũi tên] né đòn · [Space] tung chiêu.",
         url: ""
@@ -204,7 +206,7 @@ const GAMES = [
         category: "Phiêu lưu",
         palette: ["#172b23", "#20523d"],
         icon: "🌿",
-        thumb: "",
+        thumb: "images/thumb_09_dat-rung-phuong-nam.jpg",
         description: "Hành trình phiêu lưu qua khung cảnh sông nước và rừng tràm miền Tây.",
         controls: "[Mũi tên] di chuyển · [Space] đọc cốt truyện.",
         url: ""
