@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Showcase · Trần Hiểu Phong — GameMaker Studio 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="container topbar-inner">
+            <a class="brand" href="#showcase">
+                <span class="brand-mark" aria-hidden="true">GM</span>
+                <span>TRẦN HIỂU PHONG</span>
+            </a>
+            <nav class="nav-links" aria-label="Điều hướng chính">
+                <a href="#showcase" data-nav="showcase" aria-current="page">Bộ sưu tập game</a>
+                <a href="#huong-dan" data-nav="guide">Hướng dẫn xuất web</a>
+            </nav>
+        </div>
+    </header>
+
+    <div id="view-showcase">
+        <section class="hero" id="top">
+            <div class="container hero-inner">
+                <div>
+                    <p class="hero-eyebrow">GameMaker Showcase</p>
+                    <h1 class="hero-title">Made by Trần Hiểu Phong</h1>
+                    <p class="hero-lead">
+                        Tuyển tập các trò chơi 2D do Hiểu Phong tự thiết kế cốt truyện, đồ họa và lập trình bằng GameMaker Studio 2.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#showcase">Xem 25 trò chơi</a>
+                        <button type="button" class="btn btn-secondary" data-play-id="22">Chơi game nổi bật ▶</button>
+                        <a class="btn btn-secondary" href="#huong-dan">Hướng dẫn của Phong →</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <strong id="total-count">25</strong>
+                            <span>Trò chơi hiển thị</span>
+                        </div>
+                        <div class="stat-item">
+                            <strong>GMS2</strong>
+                            <span>Công cụ phát triển</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="creator-banner">
+                    <div class="creator-photo-wrap">
+                        <img id="creator-photo" alt="Ảnh tác giả Trần Hiểu Phong đang lập trình game">
+                    </div>
+                    <div class="creator-bar">
+                        <p class="creator-caption"><strong>Trần Hiểu Phong</strong> · Tác giả</p>
+                        <label class="upload-label" for="photo-picker">
+                            Chọn ảnh thử
+                            <input class="sr-only" type="file" id="photo-picker" accept="image/*">
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <main class="container section" id="showcase">
+            <div class="section-head">
+                <div>
+                    <h2 class="section-title">Danh sách trò chơi</h2>
+                    <p class="section-sub">Chọn chủ đề hoặc tìm theo tên để mở nhanh từng sản phẩm và đọc cốt truyện chi tiết.</p>
+                </div>
+            </div>
+
+            <section class="toolbar" aria-label="Lọc và tìm kiếm trò chơi">
+                <div class="filter-bar" id="filter-bar" role="group" aria-label="Nhóm trò chơi">
+                    <button type="button" class="filter-btn" data-filter="Tất cả" aria-pressed="true">Tất cả</button>
+                    <button type="button" class="filter-btn" data-filter="Truyện ma" aria-pressed="false">Truyện ma</button>
+                    <button type="button" class="filter-btn" data-filter="Doraemon & Shin" aria-pressed="false">Doraemon &amp; Shin</button>
+                    <button type="button" class="filter-btn" data-filter="Phiêu lưu" aria-pressed="false">Phiêu lưu</button>
+                    <button type="button" class="filter-btn" data-filter="Kinh điển" aria-pressed="false">Kinh điển</button>
+                </div>
+                <div class="search-field">
+                    <input type="search" id="search-input" class="search-input" placeholder="Tìm tên trò chơi..." aria-label="Tìm tên trò chơi">
+                </div>
+            </section>
+
+            <div class="games-grid" id="games-grid"></div>
+
+            <section class="roadmap-section" id="nhat-ky" aria-labelledby="roadmap-title">
+                <div class="section-head">
+                    <div>
+                        <h2 class="section-title" id="roadmap-title">Nhật ký phiên bản &amp; Dự án sắp ra mắt</h2>
+                        <p class="section-sub">Theo dõi các cột mốc cập nhật trang Showcase và những dự án Hiểu Phong đang ấp ủ.</p>
+                    </div>
+                </div>
+
+                <div class="roadmap-grid">
+                    <div class="roadmap-panel">
+                        <h3 class="roadmap-heading">Đang phát triển &amp; Sắp tới</h3>
+                        <ul class="roadmap-list">
+                            <li class="roadmap-item">
+                                <div class="roadmap-item-head">
+                                    <strong>Giáo sư Chuối — Phần 2: Ông bác người Nhật (#23)</strong>
+                                    <span class="tag tag-wip">Đang phát triển</span>
+                                </div>
+                                <p>Đã dựng màn hình Menu khởi đầu; chờ bổ sung cốt truyện phòng chơi và hệ thống tương tác mới.</p>
+                            </li>
+                            <li class="roadmap-item">
+                                <div class="roadmap-item-head">
+                                    <strong>Xuất bản đợt 1 lên GX.games</strong>
+                                    <span class="tag">Kế hoạch</span>
+                                </div>
+                                <p>Ưu tiên đưa nhóm truyện ma nổi bật (<em>Doraemon 2h15 sáng</em>, <em>Giáo sư Chuối 1</em>, <em>Slide in the Woods</em>) lên chơi trực tiếp trên trình duyệt.</p>
+                            </li>
+                            <li class="roadmap-item">
+                                <div class="roadmap-item-head">
+                                    <strong>Bổ sung ảnh chụp cho 11 dự án còn lại</strong>
+                                    <span class="tag">Kế hoạch</span>
+                                </div>
+                                <p>Chụp màn hình trực tiếp từ GameMaker Studio 2 theo tỷ lệ <code>16:9</code> (<code>640×360</code>) để thay dần khung minh họa dự phòng.</p>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="roadmap-panel">
+                        <h3 class="roadmap-heading">Nhật ký cập nhật</h3>
+                        <ol class="changelog-list">
+                            <li class="changelog-item">
+                                <span class="changelog-ver">v1.3</span>
+                                <div>
+                                    <strong>Bổ sung trang con Hướng dẫn xuất web &amp; Nhật ký</strong>
+                                    <p>Hiểu Phong đóng vai người hướng dẫn 4 bước xuất game GX.games, kèm Checklist, FAQ và lộ trình cập nhật.</p>
+                                </div>
+                            </li>
+                            <li class="changelog-item">
+                                <span class="changelog-ver">v1.2</span>
+                                <div>
+                                    <strong>Gắn ảnh Banner tác giả &amp; 14/25 thumbnail thật</strong>
+                                    <p>Chuẩn hóa toàn bộ ảnh chụp từ kho dự án 2023–2026 về tỷ lệ 16:9 và đồng bộ cốt truyện 11 màn của <em>Vương quốc nguệch ngoạc</em>.</p>
+                                </div>
+                            </li>
+                            <li class="changelog-item">
+                                <span class="changelog-ver">v1.1</span>
+                                <div>
+                                    <strong>Hoàn thiện cốt truyện 5 dự án Truyện ma &amp; đánh dấu #23</strong>
+                                    <p>Tổng hợp đầy đủ nhân vật, phím điều khiển và chuyển dự án <em>Giáo sư Chuối Phần 2</em> sang trạng thái Đang phát triển.</p>
+                                </div>
+                            </li>
+                            <li class="changelog-item">
+                                <span class="changelog-ver">v1.0</span>
+                                <div>
+                                    <strong>Ra mắt Showcase 25 trò chơi GameMaker Studio 2</strong>
+                                    <p>Khởi tạo giao diện lấy cảm hứng từ GameMaker Showcase với bộ lọc chủ đề, tìm kiếm nhanh và hộp thoại chi tiết.</p>
+                                </div>
+                            </li>
+                        </ol>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <article id="view-guide" hidden aria-labelledby="guide-title">
+        <section class="hero guide-hero">
+            <div class="container guide-hero-inner">
+                <div>
+                    <p class="hero-eyebrow">Góc hướng dẫn của Phong</p>
+                    <h1 class="hero-title" id="guide-title">Đưa game GameMaker lên chơi trên web</h1>
+                    <p class="hero-lead">
+                        Chào các bạn! Mình là Hiểu Phong. Sau hơn 20 dự án GameMaker Studio 2 từ năm 2023 đến nay, mình tổng hợp lại 4 bước ngắn gọn để xuất một tệp dự án <code>.yyz</code> lên chơi trực tiếp trên trình duyệt bằng <strong>GX.games</strong> miễn phí và gắn nút <strong>Chơi ngay</strong> vào trang Showcase này.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#buoc-thuc-hanh">Bắt đầu 4 bước ↓</a>
+                        <a class="btn btn-secondary" href="#showcase">← Quay lại Bộ sưu tập</a>
+                    </div>
+                </div>
+
+                <aside class="instructor-card" aria-label="Thông tin người hướng dẫn">
+                    <img id="guide-avatar" class="instructor-avatar" alt="Chân dung Trần Hiểu Phong">
+                    <div class="instructor-meta">
+                        <p class="instructor-role">Người hướng dẫn</p>
+                        <h2 class="instructor-name">Trần Hiểu Phong</h2>
+                        <p class="instructor-bio">Tác giả 25 dự án GameMaker Studio 2 · Chia sẻ quy trình xuất bản game web cho các bạn học lập trình game.</p>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <div class="container section guide-body">
+            <section class="guide-block" aria-labelledby="guide-options-title">
+                <h2 class="section-title" id="guide-options-title">Chọn nền tảng phát hành</h2>
+                <p class="section-sub">Tùy phiên bản GameMaker bạn đang dùng, có 2 cách phổ biến để đưa game lên trình duyệt:</p>
+
+                <div class="platform-grid">
+                    <div class="platform-card platform-card-recommended">
+                        <div class="platform-head">
+                            <h3>GX.games (Opera GX)</h3>
+                            <span class="tag tag-accent">Mình khuyên dùng</span>
+                        </div>
+                        <p class="card-desc">Tích hợp sẵn trong bản <strong>GameMaker Free</strong>, hoàn toàn miễn phí. Xuất trực tiếp ra chuẩn WebAssembly (WASM) và có sẵn đường link chơi ngay không cần tự thuê host.</p>
+                        <ul class="plain-list">
+                            <li>Không cần mua gói HTML5 Export.</li>
+                            <li>Tải lên thẳng từ GameMaker trong vài phút.</li>
+                            <li>Hỗ trợ chế độ <strong>Public</strong> hoặc <strong>Unlisted</strong> (chỉ ai có link mới chơi).</li>
+                        </ul>
+                    </div>
+
+                    <div class="platform-card">
+                        <div class="platform-head">
+                            <h3>itch.io (HTML5)</h3>
+                            <span class="tag">Phương án mở rộng</span>
+                        </div>
+                        <p class="card-desc">Phù hợp nếu bạn có bản quyền xuất <strong>HTML5</strong> và muốn tự thiết kế trang phát hành riêng giống các lập trình viên indie.</p>
+                        <ul class="plain-list">
+                            <li>Đóng gói game thành tệp <code>.zip</code> có sẵn <code>index.html</code>.</li>
+                            <li>Vào <em>Create new project</em> → chọn <em>Kind of project: HTML</em> → bật <em>This file will be played in the browser</em>.</li>
+                            <li>Dán link <code>https://ten-ban.itch.io/ten-game</code> vào <code>games.js</code> tương tự GX.games.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="guide-block" id="buoc-thuc-hanh" aria-labelledby="guide-steps-title">
+                <h2 class="section-title" id="guide-steps-title">4 bước xuất game lên GX.games</h2>
+                <p class="section-sub">Làm lần lượt từng bước theo đúng thứ tự mình hay dùng mỗi khi hoàn thành một dự án mới:</p>
+
+                <ol class="guide-steps">
+                    <li class="step-card">
+                        <span class="step-num" aria-hidden="true">01</span>
+                        <div class="step-content">
+                            <h3>Mở dự án <code>.yyz</code> và kiểm tra nhanh trước khi xuất</h3>
+                            <p>Mở GameMaker Studio 2 → chọn <strong>File → Import Project</strong> để mở tệp <code>.yyz</code>. Kiểm tra kích thước phòng chơi (<code>Room</code>) chuẩn 16:9 (như <code>1280×720</code> hoặc <code>960×540</code>) và thử lại các phím di chuyển (<code>Mũi tên</code>, <code>WASD</code>, <code>Space</code>). Nhớ lưu 1 bản sao lưu <code>.yyz</code> trước khi build.</p>
+                        </div>
+                    </li>
+
+                    <li class="step-card">
+                        <span class="step-num" aria-hidden="true">02</span>
+                        <div class="step-content">
+                            <h3>Chọn Target là GX.games và đăng nhập tài khoản Opera</h3>
+                            <p>Nhấn vào biểu tượng hình bia ngắm (<strong>Target Manager</strong>) ở góc trên bên phải màn hình GameMaker. Trong mục <strong>Platform</strong>, chọn <strong>GX.games</strong>. Nếu là lần đầu xuất web, GameMaker sẽ mở trình duyệt để bạn đăng nhập tài khoản <strong>Opera</strong> miễn phí và liên kết với kho game.</p>
+                        </div>
+                    </li>
+
+                    <li class="step-card">
+                        <span class="step-num" aria-hidden="true">03</span>
+                        <div class="step-content">
+                            <h3>Build game và xuất bản trên GX.games Dev Portal</h3>
+                            <p>Vào <strong>Build → Create Executable</strong> (phím tắt <kbd>Ctrl</kbd> + <kbd>F8</kbd> trên Windows hoặc <kbd>Cmd</kbd> + <kbd>F8</kbd> trên macOS) rồi chọn <strong>Upload to GX.games</strong>. Khi trang <strong>GX.games Dev Portal</strong> mở lên: nhập tên game, tải ảnh bìa <code>640×360</code> từ thư mục <code>images/</code>, chọn <strong>Public</strong> (hoặc <strong>Unlisted</strong>), nhấn <strong>Publish</strong> rồi sao chép link trò chơi.</p>
+                        </div>
+                    </li>
+
+                    <li class="step-card">
+                        <span class="step-num" aria-hidden="true">04</span>
+                        <div class="step-content">
+                            <h3>Gắn link vào <code>games.js</code> để kích hoạt nút Chơi ngay</h3>
+                            <p>Mở tệp <code>games.js</code> trong thư mục website bằng VS Code hoặc Notepad, tìm đúng tên game trong danh sách <code>GAMES</code> và dán link vừa sao chép vào trường <code>url</code>. Lưu tệp (<kbd>Ctrl</kbd> + <kbd>S</kbd>) và tải lại trang web — nút <strong>Chơi ngay ▶</strong> sẽ tự động mở game trực tuyến.</p>
+
+                            <div class="code-box">
+                                <div class="code-box-head">
+                                    <span>games.js — Mẫu gắn link Chơi ngay</span>
+                                    <button type="button" class="btn-copy" data-copy-snippet>Sao chép mẫu</button>
+                                </div>
+                                <pre class="code-pre"><code id="code-snippet">{
+    id: 22,
+    title: "Doraemon và Câu Chuyện ma 2 Giờ 15 sáng",
+    category: "Truyện ma",
+    thumb: "images/thumb_22_doraemon-2h15.jpg",
+    description: "Suneo mất tích lúc 2h15 sáng tại nghĩa trang cũ...",
+    controls: "[Space] đọc thoại · [←/→] di chuyển · [E] đánh",
+    url: "https://gx.games/games/ma-game-cua-ban/doraemon-2h15/"
+}</code></pre>
+                            </div>
+                        </div>
+                    </li>
+                </ol>
+            </section>
+
+            <section class="guide-block" aria-labelledby="guide-checklist-title">
+                <h2 class="section-title" id="guide-checklist-title">Checklist kiểm tra trước khi bấm Publish</h2>
+                <p class="section-sub">Tích chọn từng mục khi bạn làm để đảm bảo game chạy mượt ngay lần đầu gửi cho bạn bè hoặc thầy cô chơi thử:</p>
+
+                <div class="checklist-card">
+                    <label class="check-row"><input type="checkbox"><span>Đã có màn hình Menu mở đầu (nhấn Play hoặc Space) để trình duyệt cho phép phát âm thanh.</span></label>
+                    <label class="check-row"><input type="checkbox"><span>Đã kiểm tra toàn bộ phím điều khiển hoạt động tốt trên trình duyệt (không trùng phím tắt hệ thống).</span></label>
+                    <label class="check-row"><input type="checkbox"><span>Nhạc nền đã chuyển sang định dạng <code>.ogg</code> để giảm dung lượng tải trang.</span></label>
+                    <label class="check-row"><input type="checkbox"><span>Đã có ảnh thumbnail tỷ lệ <code>16:9</code> (<code>640×360</code>) lưu gọn trong thư mục <code>images/</code>.</span></label>
+                    <label class="check-row"><input type="checkbox"><span>Đã dán link GX.games / itch.io vào trường <code>url</code> trong <code>games.js</code> và bấm thử nút <strong>Chơi ngay ▶</strong>.</span></label>
+                </div>
+            </section>
+
+            <section class="guide-block" aria-labelledby="guide-faq-title">
+                <h2 class="section-title" id="guide-faq-title">Mẹo &amp; lỗi thường gặp (Kinh nghiệm của Phong)</h2>
+                <p class="section-sub">Những lỗi nhỏ mình từng gặp khi chạy game GameMaker trên web và cách xử lý nhanh:</p>
+
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>Mở game trên web nhưng không nghe thấy nhạc nền ngay?</summary>
+                        <p>Các trình duyệt (Chrome, Edge, Opera, Safari) đều chặn tự phát âm thanh cho tới khi người chơi click chuột hoặc bấm phím đầu tiên. Giải pháp đơn giản nhất là luôn để 1 màn hình Menu đầu game (nhấn nút <strong>Play</strong> hoặc phím <strong>Space</strong> rồi mới bắt đầu phát nhạc).</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Chữ tiếng Việt trong game bị lỗi dấu hoặc hiện ô vuông?</summary>
+                        <p>Trước khi xuất web, hãy mở từng <strong>Font Asset</strong> trong GameMaker, dùng font hỗ trợ Unicode tiếng Việt (như Roboto, Arial, Be Vietnam Pro) và thêm đầy đủ dải ký tự Tiếng Việt (<em>Character Ranges</em>) để GameMaker đóng gói đủ dấu.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Game tải khá lâu khi gửi link cho bạn bè chơi?</summary>
+                        <p>Nguyên nhân thường do file nhạc nền dạng <code>.wav</code> nặng hàng chục MB hoặc ảnh nền độ phân giải quá lớn. Bạn chỉ cần đổi nhạc nền sang <code>.ogg</code>, giảm kích thước ảnh nền về chuẩn <code>1280×720</code> rồi build lại.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Làm sao thêm dự án mới (#26, #27...) vào trang Showcase này?</summary>
+                        <p>Chỉ cần lưu ảnh bìa mới (<code>640×360</code>) vào thư mục <code>images/</code>, mở <code>games.js</code>, nhân bản 1 khối game ở đầu mảng <code>GAMES</code> và điền tên, thể loại, mô tả, hướng dẫn điều khiển cùng link <code>url</code>. Không cần sửa gì thêm trong <code>index.html</code> hay <code>style.css</code>.</p>
+                    </details>
+                </div>
+            </section>
+
+            <div class="guide-footer-cta">
+                <div>
+                    <h3>Sẵn sàng chơi thử các dự án của Phong?</h3>
+                    <p>Quay lại trang Showcase để khám phá 25 trò chơi và cốt truyện chi tiết.</p>
+                </div>
+                <a class="btn btn-primary" href="#showcase">← Quay lại Bộ sưu tập game</a>
+            </div>
+        </div>
+    </article>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span>Trần Hiểu Phong · GameMaker Studio 2 Showcase</span>
+            <span>Thuần HTML · CSS · JavaScript</span>
+        </div>
+    </footer>
+
+    <dialog class="game-dialog" id="game-dialog" aria-labelledby="dialog-title">
+        <div class="dialog-head">
+            <div class="dialog-title-group">
+                <h2 class="card-title" id="dialog-title">Chi tiết trò chơi</h2>
+                <span class="tag tag-wip" id="dialog-status" hidden>Đang phát triển</span>
+            </div>
+            <form method="dialog">
+                <button type="submit" class="btn btn-secondary" aria-label="Đóng hộp thoại">Đóng</button>
+            </form>
+        </div>
+        <div class="dialog-body">
+            <p class="card-desc" id="dialog-desc"></p>
+            <div class="dialog-story" id="dialog-story" hidden></div>
+            <p class="dialog-characters" id="dialog-characters" hidden></p>
+            <p class="controls-note" id="dialog-controls"></p>
+            <p class="dialog-hint" id="dialog-hint"></p>
+        </div>
+    </dialog>
+
+    <script src="games.js"></script>
+</body>
+</html>
