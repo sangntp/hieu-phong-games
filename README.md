@@ -41,3 +41,7 @@ git push -u origin main
 2. Dán đường link từ **GX.games** hoặc **itch.io** vào trường `url: "..."`.
 3. Nếu thêm ảnh thumbnail mới (tỷ lệ `16:9`, kích thước `640×360`), lưu vào thư mục `images/` rồi điền đường dẫn vào trường `thumb`.
 4. Lưu tệp và push bản cập nhật mới lên GitHub — trang web sẽ tự động cập nhật sau 1 phút.
+<<<<<<< HEAD
+=======
+"# hieu-phong-games" 
+>>>>>>> f5c6f8f1900342dca3570e2f442b46569a2ca1d8
